@@ -1,9 +1,9 @@
-# Architecture and DevOps Diagrams
+# DevOps Diagrams
 
-## DevOps Workflow Diagram
+## DevOps Workflow
 
-![DevOps Workflow](devops-workflow.drawio.png)
+![DevOps Workflow](./devops-workflow.drawio.png)
 
-## Monolithic Architecture Diagram
+## Monolithic Architecture
 
-![Monolithic Architecture](monolithic-architecture.png)
+![Monolithic Architecture](./monolithic-architecture.png)
